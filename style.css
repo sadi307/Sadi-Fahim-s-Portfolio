@@ -1,0 +1,166 @@
+<style>
+  section {
+    padding: 100px 0;
+    min-height: 100vh;
+  }
+
+  /* Navbar button hover effects */
+  .navbar-nav .nav-link {
+    transition: all 0.3s ease;
+  }
+
+  .navbar-nav .nav-link:hover {
+    transform: scale(1.1);
+    color: #fff !important;
+  }
+
+  /* Specific button color changes on hover */
+  .btn-outline-primary:hover {
+    background-color: #0d6efd;
+    color: white !important;
+  }
+
+  .btn-outline-success:hover {
+    background-color: #198754;
+    color: white !important;
+  }
+
+  .btn-outline-warning:hover {
+    background-color: #ffc107;
+    color: black !important;
+  }
+
+  .btn-outline-danger:hover {
+    background-color: #dc3545;
+    color: white !important;
+  }
+
+  .btn-outline-dark:hover {
+    background-color: #343a40;
+    color: white !important;
+  }
+
+  /* Add hover effect to Home section buttons */
+  #home .btn {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  #home .btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  }
+</style>
+a.social {
+  display:inline-block;
+  width:40px;
+  height:40px;
+  line-height:40px;
+  text-align:center;
+  margin:8px;
+  border-radius:50%;
+  font-size:18px;
+  color:#495057;              /* default icon color */
+  background:transparent;
+  transition: transform .22s ease, background-color .22s ease, color .22s ease;
+  text-decoration:none;
+}
+
+/* Hover / active styles */
+a.social:hover { transform: scale(1.15); text-decoration:none; }
+
+/* Brand colors on hover */
+a.social.facebook:hover { background:#1877f2; color:#fff; }
+a.social.linkedin:hover { background:#0A66C2; color:#fff; }
+a.social.github:hover { background:#171515; color:#fff; }
+.service-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.service-card:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+.projects .project { display: none; }
+#all:checked ~ .projects .project { display: block; }
+#web:checked ~ .projects .web { display: block; }
+#design:checked ~ .projects .design { display: block; }
+<!-- Hover Effect for Projects -->
+<style>
+  .project-item:hover .overlay {
+    opacity: 1;
+  }
+
+  .project-item:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  }
+  .btn-gradient {
+    background: linear-gradient(135deg, #00796b, #43a047);
+    color: #fff;
+    border: none;
+    transition: background 0.3s;
+  }
+  .btn-gradient:hover {
+    background: linear-gradient(135deg, #004d40, #1b5e20);
+    color: #fff;
+  }
+  .nav-link {
+  position: relative;
+  transition: color 0.3s;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  background-color: #0d6efd;
+  left: 0;
+  bottom: -5px;
+  transition: width 0.3s;
+}
+
+/* Hover effect */
+.nav-link:hover {
+  color: #0d6efd;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+/* Active effect using :target */
+:target ~ nav .nav-link[href*="#"]:not(:hover)::after {
+  width: 0;
+}
+
+/* For clicked anchor links (optional) */
+.nav-link:focus {
+  color: #0d6efd;
+  font-weight: 600;
+}
+
+/* Section buttons hover */
+.btn-dark:hover {
+  background-color: #0d6efd;
+  border-color: #0d6efd;
+  transform: scale(1.05);
+  transition: all 0.3s ease-in-out;
+}
+
+.btn-outline-success:hover {
+  background-color: #198754;
+  color: #fff;
+  border-color: #198754;
+  transform: scale(1.05);
+  transition: all 0.3s ease-in-out;
+}
+
+/* GitHub Button Hover */
+.btn-github:hover {
+  background: #000;
+  box-shadow: 0 0 12px rgba(0,0,0,0.5);
+  transform: scale(1.05);
+  transition: all 0.3s ease-in-out;
+}

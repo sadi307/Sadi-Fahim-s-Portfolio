@@ -1,0 +1,28 @@
+#about-social .btn {
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+#about-social .btn:hover {
+  transform: scale(1.2);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+a img {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+a {
+  text-decoration: none !important; /* removes underline/blue mark */
+  outline: none !important;        /* removes focus blue outline */
+}
+a img {
+  display: inline-block;
+  vertical-align: middle;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+a img:hover {
+  transform: scale(1.2); /* zoom effect */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3); /* soft shadow */
+  border-radius: 50%; /* makes hover look circular */
+}
